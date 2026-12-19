@@ -1,1 +1,1 @@
-Start Pproposal by Nisha-Thirumalai-Nambi 
+Slot proposal by @Nisha-Thirumalai-Nambi 
